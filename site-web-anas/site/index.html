@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil - Anas Besbes</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Anas Besbes</h1>
+    <p>Étudiant en informatique - IIT</p>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="actif"><i class="fa-solid fa-house"></i> Accueil</a></li>
+        <li><a href="parcours.html"><i class="fa-solid fa-graduation-cap"></i> Parcours</a></li>
+        <li><a href="competences.html"><i class="fa-solid fa-laptop-code"></i> Compétences</a></li>
+        <li><a href="stages.html"><i class="fa-solid fa-briefcase"></i> Stages</a></li>
+        <li><a href="evenements.html"><i class="fa-solid fa-calendar-days"></i> Événements</a></li>
+        <li><a href="matieres.html"><i class="fa-solid fa-book"></i> Matières</a></li>
+        <li><a href="passions.html"><i class="fa-solid fa-heart"></i> Passions</a></li>
+        <li><a href="quiz.html"><i class="fa-solid fa-circle-question"></i> Quiz</a></li>
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        <li><a href="temoignage.html"><i class="fa-solid fa-comment-dots"></i> Témoignage IIT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="accueil">
+      <img src="images/photo.jpg" alt="Photo d’Anas Besbes" class="photo">
+      <article>
+        <h2>Bonjour, je suis Anas</h2>
+        <p class="infos">
+          <i class="fa-solid fa-location-dot"></i> Sfax, Tunisie
+          &nbsp;|&nbsp;
+          <i class="fa-solid fa-graduation-cap"></i> Élève ingénieur
+        </p>
+        <p>Je m’appelle <strong>Anas Besbes</strong>, j’ai 23 ans et j’habite à Sfax (Tunisie).
+        Je suis diplômé en Licence en Génie Logiciel et Systèmes d’Information (GLSI)
+        et je poursuis mes études à l’IIT en cycle d’ingénieur.</p>
+        <p>Je suis passionné par le développement web, l’intelligence artificielle et la cybersécurité.</p>
+        <p id="bienvenue"></p>
+        <a href="parcours.html" class="bouton"><i class="fa-solid fa-route"></i> Voir mon parcours</a>
+        <a href="contact.html" class="bouton bouton-contour"><i class="fa-solid fa-paper-plane"></i> Me contacter</a>
+      </article>
+    </section>
+
+    <section>
+      <h2><i class="fa-solid fa-chart-simple"></i> En quelques chiffres</h2>
+      <div class="chiffres">
+        <div class="chiffre">
+          <strong>3</strong>
+          <span>stages réalisés</span>
+        </div>
+        <div class="chiffre">
+          <strong>2</strong>
+          <span>diplômes obtenus</span>
+        </div>
+        <div class="chiffre">
+          <strong>7</strong>
+          <span>langages de programmation</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><i class="fa-solid fa-compass"></i> Découvrir mon site</h2>
+      <div class="cartes">
+        <a href="parcours.html" class="carte">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <h3>Parcours</h3>
+          <p>Mes diplômes et formations</p>
+        </a>
+        <a href="competences.html" class="carte">
+          <i class="fa-solid fa-laptop-code"></i>
+          <h3>Compétences</h3>
+          <p>Langages, frameworks et outils</p>
+        </a>
+        <a href="stages.html" class="carte">
+          <i class="fa-solid fa-briefcase"></i>
+          <h3>Stages</h3>
+          <p>Mes expériences en entreprise</p>
+        </a>
+        <a href="passions.html" class="carte">
+          <i class="fa-solid fa-heart"></i>
+          <h3>Passions</h3>
+          <p>Ce que j’aime faire</p>
+        </a>
+        <a href="quiz.html" class="carte">
+          <i class="fa-solid fa-circle-question"></i>
+          <h3>Quiz</h3>
+          <p>Teste tes connaissances en web</p>
+        </a>
+        <a href="temoignage.html" class="carte">
+          <i class="fa-solid fa-comment-dots"></i>
+          <h3>Témoignage</h3>
+          <p>Mon avis sur l’IIT</p>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2><i class="fa-solid fa-share-nodes"></i> Mes réseaux</h2>
+      <ul class="reseaux">
+        <li><a href="https://github.com/AnasBesbes" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/anas-besbes-9132402b7" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+        <li><a href="https://anasbesbes.github.io/AnasBesbesNFC.github.io/main.html" target="_blank"><i class="fa-solid fa-globe"></i> Mon portfolio</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-reseaux">
+      <a href="https://github.com/AnasBesbes" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/anas-besbes-9132402b7" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="mailto:anasbesbes8@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+    <p>© <span id="annee">2026</span> Anas Besbes - Mini-projet Programmation Web I - IIT</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
