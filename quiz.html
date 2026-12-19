@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz - Anas Besbes</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Anas Besbes</h1>
+    <p>Étudiant en informatique - IIT</p>
+    <nav>
+      <ul>
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Accueil</a></li>
+        <li><a href="parcours.html"><i class="fa-solid fa-graduation-cap"></i> Parcours</a></li>
+        <li><a href="competences.html"><i class="fa-solid fa-laptop-code"></i> Compétences</a></li>
+        <li><a href="stages.html"><i class="fa-solid fa-briefcase"></i> Stages</a></li>
+        <li><a href="evenements.html"><i class="fa-solid fa-calendar-days"></i> Événements</a></li>
+        <li><a href="matieres.html"><i class="fa-solid fa-book"></i> Matières</a></li>
+        <li><a href="passions.html"><i class="fa-solid fa-heart"></i> Passions</a></li>
+        <li><a href="quiz.html" class="actif"><i class="fa-solid fa-circle-question"></i> Quiz</a></li>
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        <li><a href="temoignage.html"><i class="fa-solid fa-comment-dots"></i> Témoignage IIT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h2><i class="fa-solid fa-circle-question"></i> Quiz : HTML, CSS et JavaScript</h2>
+      <p>Réponds aux 12 questions puis clique sur « Valider » pour voir ta note et la correction.</p>
+
+      <form id="formQuiz">
+        <fieldset>
+          <legend>Question 1 : Que signifie HTML ?</legend>
+          <label><input type="radio" name="q1" value="0"> Hyper Transfer Markup Language</label>
+          <label><input type="radio" name="q1" value="1"> High Tech Modern Language</label>
+          <label><input type="radio" name="q1" value="2"> Hyper Text Markup Language</label>
+        </fieldset>
+        <fieldset>
+          <legend>Question 2 : Quelle balise définit le titre principal d’une page ?</legend>
+          <label><input type="radio" name="q2" value="0"> &lt;h1&gt;</label>
+          <label><input type="radio" name="q2" value="1"> &lt;head&gt;</label>
+          <label><input type="radio" name="q2" value="2"> &lt;title&gt;</label>
+        </fieldset>
+        <fieldset>
+          <legend>Question 3 : Quelle balise sémantique sert à créer le menu de navigation ?</legend>
+          <label><input type="radio" name="q3" value="0"> &lt;menu&gt;</label>
+          <label><input type="radio" name="q3" value="1"> &lt;nav&gt;</label>
+          <label><input type="radio" name="q3" value="2"> &lt;links&gt;</label>
+        </fieldset>
+        <fieldset>
+          <legend>Question 4 : Quel attribut contient l’adresse d’un lien ?</legend>
+          <label><input type="radio" name="q4" value="0"> src</label>
+          <label><input type="radio" name="q4" value="1"> link</label>
+          <label><input type="radio" name="q4" value="2"> href</label>
+        </fieldset>
+        <fieldset>
+          <legend>Question 5 : Quelle balise affiche une image ?</legend>
+          <label><input type="radio" name="q5" value="0"> &lt;img&gt;</label>
+          <label><input type="radio" name="q5" value="1"> &lt;image&gt;</label>
+          <label><input type="radio" name="q5" value="2"> &lt;pic&gt;</label>
+        </fieldset>
+        <fieldset>
+          <legend>Question 6 : Que signifie CSS ?</legend>
+          <label><input type="radio" name="q6" value="0"> Computer Style Sheets</label>
+          <label><input type="radio" name="q6" value="1"> Cascading Style Sheets</label>
+          <label><input type="radio" name="q6" value="2"> Creative Style System</label>
+        </fieldset>
+        <fieldset>
+          <legend>Question 7 : Quelle propriété CSS change la couleur du texte ?</legend>
+          <label><input type="radio" name="q7" value="0"> text-color</label>
+          <label><input type="radio" name="q7" value="1"> font-color</label>
+          <label><input type="radio" name="q7" value="2"> color</label>
+        </fieldset>
+        <fieldset>
+          <legend>Question 8 : Quelle balise relie une feuille de style CSS à la page ?</legend>
+          <label><input type="radio" name="q8" value="0"> &lt;link&gt;</label>
+          <label><input type="radio" name="q8" value="1"> &lt;css&gt;</label>
+          <label><input type="radio" name="q8" value="2"> &lt;style src&gt;</label>
+        </fieldset>
+        <fieldset>
+          <legend>Question 9 : Quel langage rend la page interactive dans le navigateur ?</legend>
+          <label><input type="radio" name="q9" value="0"> HTML</label>
+          <label><input type="radio" name="q9" value="1"> JavaScript</label>
+          <label><input type="radio" name="q9" value="2"> CSS</label>
+        </fieldset>
+        <fieldset>
+          <legend>Question 10 : Quelle balise crée un tableau ?</legend>
+          <label><input type="radio" name="q10" value="0"> &lt;grid&gt;</label>
+          <label><input type="radio" name="q10" value="1"> &lt;tab&gt;</label>
+          <label><input type="radio" name="q10" value="2"> &lt;table&gt;</label>
+        </fieldset>
+        <fieldset>
+          <legend>Question 11 : Quelle balise sémantique représente le pied de page ?</legend>
+          <label><input type="radio" name="q11" value="0"> &lt;bottom&gt;</label>
+          <label><input type="radio" name="q11" value="1"> &lt;footer&gt;</label>
+          <label><input type="radio" name="q11" value="2"> &lt;end&gt;</label>
+        </fieldset>
+        <fieldset>
+          <legend>Question 12 : Quelle instruction JavaScript sélectionne un élément par son id ?</legend>
+          <label><input type="radio" name="q12" value="0"> document.getElementById()</label>
+          <label><input type="radio" name="q12" value="1"> document.getId()</label>
+          <label><input type="radio" name="q12" value="2"> document.selectId()</label>
+        </fieldset>
+        <button type="submit"><i class="fa-solid fa-check"></i> Valider</button>
+        <button type="reset" class="bouton-secondaire"><i class="fa-solid fa-rotate-left"></i> Recommencer</button>
+      </form>
+
+      <div id="resultat"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-reseaux">
+      <a href="https://github.com/AnasBesbes" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/anas-besbes-9132402b7" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="mailto:anasbesbes8@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+    <p>© <span id="annee">2026</span> Anas Besbes - Mini-projet Programmation Web I - IIT</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
